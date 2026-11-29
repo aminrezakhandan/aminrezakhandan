@@ -16,7 +16,7 @@ I’m a postdoctoral researcher at UCLA Health’s Center for Advanced Surgical 
 ## Selected projects
 
 - [Precision Aging Network](https://precisionagingnetwork.org/) — Digital biomarker research on biological aging and cognition in the Healthy Minds for Life cohort.
-- [DFU Risk Radar](https://github.com/aminrezakhandan/dfu-risk-radar) — Research prototype that visualizes risk profiles for participant attrition in a diabetic foot ulcer offloading trial.
+- [SmartBoot](https://clinicaltrials.gov/study/NCT04460573) — Randomized trial evaluating sensor-equipped offloading boots and adherence in people with diabetic foot ulcers. [DFU Risk Radar](https://github.com/aminrezakhandan/dfu-risk-radar) visualizes participant attrition risk profiles from the study.
+- [Tele-Exergame](https://www.uclahealth.org/clinical-trials/remote-game-based-exercise-program-cognitive-and-motor) — Randomized trial evaluating sensor-guided, game-based home exercise for adults with mild cognitive impairment or mild dementia.
 - [IMoveLab](https://github.com/CMU-MBL/IMoveLab) — Carnegie Mellon University collaboration on human motion tracking with inertial measurement units.
-- [Multimodal Imaging ROI Analyzer](https://github.com/aminrezakhandan/hyperview-roi-app) — Streamlit app for measuring intensity and geometry in regions of interest in standard images, DICOM files, and CSV pixel maps.
 - [Ice Skating Biomechanics](https://github.com/aminrezakhandan/Ice_Skating_Biomechanics) — Wearable-sensor research on skating performance and fatigue.
